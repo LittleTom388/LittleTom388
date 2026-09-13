@@ -15,8 +15,8 @@
 {
   "name": "Nghiem Pham",
   "role": "Backend & Systems Developer",
-  "education": "Knox College — B.S. Computer Science & Mathematics (3.9 GPA)",
-  "honors": ["Dean's List", "Carr Prize in Mathematics"],
+  "education": "Knox College — B.S. Computer Science (3.9 GPA)",
+  "honors": ["Dean's List"],
   "looking_for": "Internship Opportunities"
 }
 ```
